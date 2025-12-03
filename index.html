@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors Activity – Plant Table</title>
+
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<style> 
+/* 1. Universal Selector – Reset margin and padding */
+* {margin: 0; 
+padding: 0;
+
+
+}
+        /* 2. Table Styling */
+        table {
+            border-collapse: collapse;
+            width: 85%;
+            margin: 25px auto;
+            background-color: lightskyblue ;
+            font-family: Arial, sans-serif;
+            font-size: 50px;
+        }
+                th {
+            background-color: pink;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            border: 2px solid black;
+        }
+
+
+/* 3. Class Selector – Style plant names */
+        .plant-name {
+            color: green;
+            font-weight: bold;
+            font-size: 50px;
+            list-style-type: none;
+        }
+        
+/* 4. ID Selector – Style the title */
+#title {
+    text-align: center;
+    background: yellow;
+    padding: 20;            border-bottom: 4px solid skyblue;
+
+}
+
+/* 5. Grouping Selector – Style all table cells and list items */
+        td, li {
+            padding: 5px;
+            border: 2px solid black;
+             }
+</style>
+
+<body>
+
+    <h2 id="title">🌱 Plant List Inside a Table</h2>
+
+    <table border="1">
+        <tr>
+            <th>Category</th>
+            <th>Plant Types</th>
+        </tr>
+
+        <tr>
+            <td>🌿 Leafy Plants</td>
+            <td>
+                <ul>
+                    <li class="plant-name">🍀 clover</li>
+                    <li class="plant-name">🍂 fallen leaf</li>
+                    <li class="plant-name">🍁 Maple leaf</li>
+                </ul>
+            </td>
+        </tr>
+
+        <tr>
+            <td>🌺 Flowering Plants</td>
+            <td>
+                <ul>
+                    <li class="plant-name">🌸 cherry blossom</li>
+                    <li class="plant-name">🌼 blossom</li>
+                    <li class="plant-name">💮 white flower</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
